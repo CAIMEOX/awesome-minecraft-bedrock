@@ -113,6 +113,7 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 * [McUnicodeFontTextureGeneratorOnline](https://github.com/codehz/minecraft-unicode-font-texture-generator-online.git) - minecraft unicode font texture generator online(Static Web Page).
 * [Php MC 3d Skin](https://github.com/supermamie/php-Minecraft-3D-skin.git) - Render a 3D view of a skin as a svg or png image.
 * [ShadowSkin](https://github.com/Fancyflame/ShadowSkin) - A minecraft online skin editor.
+* [MCSkinTools image-to-skin converter](https://mcskintools.com/image-to-minecraft-skin) - AI image-to-skin converter with a 3D preview and paid 64×64 PNG export. The PNG can be used on Bedrock platforms that allow direct custom skin imports.
 * [Skinview3d](https://github.com/bs-community/skinview3d.git) - Three.js powered Minecraft skin viewer.
 * [Snowstorm](https://github.com/JannisX11/snowstorm) - Minecraft Bedrock Particle Generator
 * [JsonUI Scripting](https://github.com/asakiyuki/JsonUI-Scripting) - A library used to create UI packs for Minecraft: Bedrock Edition
