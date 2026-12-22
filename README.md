@@ -104,6 +104,7 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 * [Golem](https://github.com/achedon12/golem) - Integration testing for PocketMine-MP plugins: boots a real server, spawns simulated players and checks what they see, locally or in GitHub Actions.
 * [SolidPing](https://github.com/fclairamb/solidping) - Self-hosted uptime monitoring with a Minecraft check that pings Bedrock (and Java) servers and alerts on downtime or low player count.
 * [EnchantCalc](https://enchantcalc.com) - Free web calculator for the cheapest enchantment/anvil order in Bedrock and Java, plus XP and Nether portal calculators.
+* [BlockCalc Hub Nether Portal Calculator](https://blockcalchub.com/nether-portal-calculator) - Free browser calculator for linking Nether portals in Bedrock and Java, no account needed.
 
 ### Resource Pack Authoring
 
