@@ -132,6 +132,7 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 * [FastBuilder](https://github.com/CAIMEOX/FastBuilder.git) - Minecraft PE Geometry Builder.
 * [Leveldb-mcpe](https://github.com/Mojang/leveldb-mcpe.git) - A fork of Google's LevelDB with added zlib compression and windows support.
 * [NBT Studio](https://github.com/tryashtar/nbt-studio) - An up-to-date NBT viewer and editor with lots of new features
+* [Schematic to MCPACK](https://almighty.you/schematic-to-mcpack) - Browser converter that turns Java .schem, .litematic and .nbt builds into a Bedrock .mcpack or .mcstructure. Files stay on your device; two models a day are free.
 * [VoxelGeometry](https://github.com/CAIMEOX/VoxelGeometry.git) - Gametest based Minecraft geometry structure generator.
 * [WorldDownloader](https://github.com/Frago9876543210/WorldDownloader.git) - Mod for minecraft-linux/mcpelauncher-client which collects chunks sent over network from server.
 * [WorldEdit-BE](https://github.com/SIsilicon/WorldEdit-BE.git) - A Minecraft Bedrock addon port of the famous WorldEdit mod for Minecraft: Java Edition
